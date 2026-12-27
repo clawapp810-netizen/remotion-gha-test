@@ -57,6 +57,8 @@ file sekaligus, pada frame-space yang sama:
   `from_frame` bab berikutnya, bab terakhir sampai akhir video. Kosongkan
   array ini (atau hilangkan field-nya) kalau video tak punya struktur babak.
 
+`scenes[].hold` opsional (default `false`): `true` = scene tidak memudar/bergeser keluar di akhir (untuk kartu CTA penutup).
+
 ## Template yang SUDAH ADA (pustaka `src/explainer/templates/`)
 
 | `template` | File | `params` | Cocok untuk |

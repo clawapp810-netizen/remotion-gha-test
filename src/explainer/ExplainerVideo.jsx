@@ -148,7 +148,7 @@ export const ExplainerVideo = ({ width, height, captions, scenespec }) => {
         if (!Comp) return null; // template tak dikenal -> skip diam2, caption tetap tampil
         return (
           <Sequence key={"scene" + i} from={s.from_frame} durationInFrames={s.duration_frames}>
-            <SceneShell index={i} durationInFrames={s.duration_frames} width={width} height={height}>
+            <SceneShell index={i} hold={s.hold === true} durationInFrames={s.duration_frames} width={width} height={height}>
               <Comp
                 width={width}
                 height={height}

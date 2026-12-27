@@ -5,11 +5,11 @@ import { CLAMP } from "./motion.js";
 
 const DIRS = [[1, 0], [0, 1], [-1, 0]];
 
-export const SceneShell = ({ index, durationInFrames, width, height, children }) => {
+export const SceneShell = ({ index, durationInFrames, width, height, hold = false, children }) => {
   const frame = useCurrentFrame();
   const [x, y] = DIRS[index % DIRS.length];
   const inP = interpolate(frame, [0, 12], [0, 1], CLAMP);
-  const outP = interpolate(frame, [durationInFrames - 9, durationInFrames], [0, 1], CLAMP);
+  const outP = hold ? 0 : interpolate(frame, [durationInFrames - 9, durationInFrames], [0, 1], CLAMP);
   const ease = 1 - Math.pow(1 - inP, 3);
   const k = (1 - ease) - outP * outP;
   return (
