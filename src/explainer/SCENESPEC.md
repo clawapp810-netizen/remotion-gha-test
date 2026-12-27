@@ -95,6 +95,9 @@ file sekaligus, pada frame-space yang sama:
 | `race-lines` | `RaceLines.jsx` | `{title?, up:{label, at?}, down:{label, at?}, crossAt?, crossLabel?, xLabel?, footnote?}` | Dua tren saling mendekat, titik potong belum diketahui |
 | `lock-break` | `LockBreak.jsx` | `{kicker?, label, attacker?, attackAt?, breakAt?, verdict?, footnote?}` | Gembok diserang lalu jebol (klaim "proteksi X bisa ditembus"). Portrait |
 | `record-wipe` | `RecordWipe.jsx` | `{title?, rows:[{label}], mark?, wipeAt?, wipeStep?, stamp?:{text, at}, footnote?}` | Catatan terhapus baris demi baris -> ketidakpastian. Maks 4 baris. Portrait |
+| `bubble-inflate` | `BubbleInflate.jsx` | `{title?, label, sub?, tags?:[{text, at?}], footnote?}` | Gelembung mengembang (metafora bubble) + chip keterangan |
+| `money-loop` | `MoneyLoop.jsx` | `{title?, a:{label}, b:{label}, forward:{text, at?}, back:{text, at?}, center?:{text, at?}, footnote?}` | Aliran timbal balik antara 2 pihak |
+| `bar-compare` | `BarCompare.jsx` | `{title?, bars:[{label, value, display, at?, tone?}], max?, badge?:{text, at?}, footnote?}` | Perbandingan besaran satu skala |
 
 Semua `at`/`pickAt`/`changeAt`/`badAt`/`moveAt`/`drainEnd`/`revealStart`/`revealEnd`/`revealAt` = frame **lokal** scene (frame global dikurangi `from_frame` scene) dan opsional kecuali disebut lain.
 
@@ -226,4 +229,8 @@ non-narasi kini otomatis, lihat bagian di atas.
 ## Catatan revisi job-37 (2026-12-23) -- video potret 1080x1350
 
 - 2 template BARU generik: `lock-break`, `record-wipe` (`attackAt`/`breakAt`/`wipeAt`/`stamp.at` = frame lokal).
+
+## Catatan revisi job-42 (2026-12-27)
+
+- 3 template BARU generik: `bubble-inflate`, `money-loop`, `bar-compare` (`at` = frame lokal).
 - Diuji render still di 1080x1350 saja; ukuran lain belum dicek.

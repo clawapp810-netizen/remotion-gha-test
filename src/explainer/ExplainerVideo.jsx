@@ -45,6 +45,9 @@ import { WaveInterference } from "./templates/WaveInterference.jsx";
 import { RaceLines } from "./templates/RaceLines.jsx";
 import { LockBreak } from "./templates/LockBreak.jsx";
 import { RecordWipe } from "./templates/RecordWipe.jsx";
+import { BubbleInflate } from "./templates/BubbleInflate.jsx";
+import { MoneyLoop } from "./templates/MoneyLoop.jsx";
+import { BarCompare } from "./templates/BarCompare.jsx";
 import { SceneShell } from "./SceneShell.jsx";
 import { ExplainerCaption } from "./ExplainerCaption.jsx";
 import { ChapterBar } from "./ChapterBar.jsx";
@@ -86,6 +89,9 @@ export const TEMPLATES = {
   "race-lines": RaceLines,
   "lock-break": LockBreak,
   "record-wipe": RecordWipe,
+  "bubble-inflate": BubbleInflate,
+  "money-loop": MoneyLoop,
+  "bar-compare": BarCompare,
 };
 
 // Ambient -- partikel kecil redup yang melayang pelan DI BELAKANG semua scene & caption, supaya
